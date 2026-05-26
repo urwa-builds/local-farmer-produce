@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - FreshFarm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Buyer.css">
+    </head>
+
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>FreshFarm</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="Home.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Listing.html" class="nav-link">Listing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="buyer.html" class="nav-link active">Cart <span class="cart-count" id="cart-count">0</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Al assistant.html" class="nav-link">AI Assistant</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="announcment.html" class="nav-link">Announcement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                     <li class="nav-item">
+                      
+                             <li><a href="register.html" class="btn">Register</a></li>
+                    
+                     </li>
+                    <li><a href="login.html" class="btn">Login</a></li>
+                    
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h1 class="page-title">Your Shopping Cart</h1>
+        
+        <div class="cart-container">
+            <!-- Cart Items -->
+            <section class="cart-items">
+                <h2 class="summary-title">Cart Items</h2>
+                <div id="cart-items-container">
+                    <!-- Cart items will be dynamically inserted here -->
+                </div>
+            </section>
+            
+            <!-- Order Summary -->
+            <section class="cart-summary">
+                <h2 class="summary-title">Order Summary</h2>
+                <div class="summary-item">
+                    <span>Subtotal:</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-item">
+                    <span>Shipping:</span>
+                    <span id="shipping">$6.00</span>
+                </div>
+                <div class="summary-item">
+                    <span>Tax:</span>
+                    <span id="tax">$4.00</span>
+                </div>
+                <div class="summary-total">
+                    <span>Total:</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <button class="checkout-btn" id="checkout-btn">Proceed to Checkout</button>
+                <a href="marketplace.html" class="continue-shopping">Continue Shopping</a>
+            </section>
+        </div>
+        
+        <!-- Payment Information -->
+        <section class="payment-info">
+            <h2>Payment Information</h2>
+            <div class="payment-methods">
+                <div class="payment-method" data-method="credit-card">
+                    <i class="fas fa-credit-card"></i>
+                    <h3>Credit/Debit Card</h3>
+                    <p>Pay securely with your card</p>
+                </div>
+                <div class="payment-method" data-method="jazzcash">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>JazzCash</h3>
+                    <p>Pay via JazzCash mobile account</p>
+                </div>
+                <div class="payment-method" data-method="easypaisa">
+                    <i class="fas fa-wallet"></i>
+                    <h3>EasyPaisa</h3>
+                    <p>Pay via EasyPaisa mobile account</p>
+                </div>
+                <div class="payment-method" data-method="cash">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h3>Cash on Delivery</h3>
+                    <p>Pay when you receive your order</p>
+                </div>
+            </div>
+            
+            <!-- Payment Details -->
+            <div id="payment-details" class="payment-details">
+                <!-- Payment forms will be dynamically inserted here -->
+            </div>
+            
+            <div class="payment-steps">
+                <h3>How to Pay</h3>
+                <ol>
+                    <li>Select your preferred payment method</li>
+                    <li>Enter your payment details</li>
+                    <li>Review your order and confirm payment</li>
+                    <li>You will receive an order confirmation</li>
+                </ol>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>FreshFarm</h3>
+                    <p>Connecting local farmers directly with consumers for fresh, organic produce straight from the farm.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="marketplace.html">Marketplace</a></li>
+                        <li><a href="Listing.html">Listing Products</a></li>
+                        <li><a href="buyer.html">Shopping Cart</a></li>
+                         <li><a href="Al assistant.html">AI Assistant</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Farm Lane, Agriculture City</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@freshfarm.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshFarm. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="Buyer.js"></script>
+</body>
+</html>

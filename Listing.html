@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Dashboard - FreshFarm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Listing.css">
+</head>
+    <body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>FreshFarm</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="Home.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Listing.html" class="nav-link active">Listing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="buyer.html" class="nav-link">Cart</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Al assistant.html" class="nav-link">AI Assistant</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="announcment.html" class="nav-link">Announcement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                    
+                    <li class="nav-item">
+                        <a href="register.html" class="btn">Register</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="btn">Login</a>
+                    </li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h1 class="page-title">Seller Dashboard</h1>
+        
+        <div class="dashboard">
+            <!-- Product Form Section -->
+            <section class="form-section">
+                <h2 class="form-title">Add New Product</h2>
+                <form id="product-form">
+                    <div class="form-group">
+                        <label for="product-name">Product Name</label>
+                        <input type="text" id="product-name" class="form-control" placeholder="Enter product name">
+                        <div class="form-error" id="name-error">Please enter a product name</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product-category">Category</label>
+                        <select id="product-category" class="form-control">
+                            <option value="">Select a category</option>
+                            <option value="fruits">Fruits</option>
+                            <option value="vegetables">Vegetables</option>
+                            <option value="dairy">Dairy</option>
+                            <option value="grains">Grains</option>
+                            <option value="organic">Organic</option>
+                        </select>
+                        <div class="form-error" id="category-error">Please select a category</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product-price">Price (Rs)</label>
+                        <input type="number" id="product-price" class="form-control" placeholder="Enter price" min="0" step="0.01">
+                        <div class="form-error" id="price-error">Please enter a valid price</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="product-description">Description</label>
+                        <textarea id="product-description" class="form-control" placeholder="Enter product description"></textarea>
+                        <div class="form-error" id="description-error">Please enter a description</div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Product Image</label>
+                        <div class="upload-options">
+                            <div class="url-input-container">
+                                <input type="text" id="product-image-url" class="form-control" placeholder="Enter image URL">
+                            </div>
+                            <div class="file-upload-container">
+                                <label for="product-image-file" class="file-input-label">
+                                    <i class="fas fa-upload"></i> Upload Image
+                                </label>
+                                <input type="file" id="product-image-file" class="file-input" accept="image/*">
+                            </div>
+                        </div>
+                        <div class="form-error" id="image-error">Please provide an image URL or upload an image</div>
+                    </div>
+                    
+                    <div class="form-group image-upload-container">
+                        <label>Image Preview</label>
+                        <div class="image-preview" id="image-preview">
+                            <div class="upload-placeholder">
+                                <i class="fas fa-image"></i>
+                                <p>Image Preview</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" id="product-organic"> Organic Product
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Add Product</button>
+                </form>
+            </section>
+            
+            <!-- Product Listings Section -->
+            <section class="listings-section">
+                <div class="listings-header">
+                    <h2 class="section-title">Your Listings</h2>
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Type here to search" id="search-input">
+                    </div>
+                </div>
+                <div class="marketplace-container">
+    <h2>Available Products</h2>
+    <div id="marketplace-grid" class="marketplace-grid"></div>
+</div>
+
+                
+                <div class="listings-container">
+                    <div class="listing-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="fruits">Fruits</button>
+                        <button class="filter-btn" data-filter="vegetables">Vegetables</button>
+                        <button class="filter-btn" data-filter="dairy">Dairy</button>
+                        <button class="filter-btn" data-filter="grains">Grains</button>
+                        <button class="filter-btn" data-filter="organic">Organic</button>
+                    </div>
+                    
+                    <div class="listings-grid" id="listings-grid">
+                        <div class="no-listings" id="no-listings">
+                            <i class="fas fa-box-open"></i>
+                            <p>No products listed yet. Add your first product!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>FreshFarm</h3>
+                    <p>Connecting local farmers directly with consumers for fresh, organic produce straight from the farm.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="marketplace.html">Marketplace</a></li>
+                        <li><a href="Listing.html">Listing Products</a></li>
+                        <li><a href="buyer.html">Shopping Cart</a></li>
+                        <li><a href="Al assistant.html">AI Assistent</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-map-marker-alt"></i> 123 Farm Lane, Agriculture City</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                    <p><i class="fas fa-envelope"></i> info@freshfarm.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshFarm. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notification -->
+    <div class="notification" id="notification">
+        Product added successfully!
+    </div>
+    <script src="Listing.js"></script>
+    </body>
+    </html>

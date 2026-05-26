@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant - FreshFarm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="AI assistant.css">
+    </head>
+
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>FreshFarm</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="Home.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Listing.html" class="nav-link">Listing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="buyer.html" class="nav-link">Cart</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="announcment.html" class="nav-link">Announcement</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="ai-chat.html" class="nav-link active">AI Assistant</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Dashbord.html" class="nav-link">Dashbord</a>
+                    </li>
+                     <li><a href="register.html" class="btn">Register</a></li>
+                    
+                     </li>
+                    <li><a href="login.html" class="btn">Login</a></li>
+                
+                      
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- AI Chat Section -->
+    <section class="ai-chat-section">
+        <div class="container">
+            <div class="ai-chat-header">
+                <h1>FreshFarm AI Assistant</h1>
+                <p>Ask any question about farming, crops, livestock, or marketplace operations. Our AI assistant is here to help farmers and customers alike.</p>
+            </div>
+
+            <div class="chat-container">
+                <div class="chat-history" id="chatHistory">
+                    <div class="message assistant">
+                        <div class="message-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <div class="message-content">
+                            Hello! I'm the FreshFarm AI Assistant. How can I help you today? You can ask me about farming techniques, crop cultivation, marketplace features, or anything else related to agriculture.
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="chat-input-container">
+                    <form class="chat-input-form" id="chatForm">
+                        <input type="text" class="chat-input" id="chatInput" placeholder="Ask a question about farming, crops, or marketplace..." required>
+                        <button type="submit" class="send-button">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="suggested-questions">
+                <div class="suggested-question" data-question="What are the best crops to grow in clay soil?">
+                    What are the best crops to grow in clay soil?
+                </div>
+                <div class="suggested-question" data-question="How often should I water tomato plants?">
+                    How often should I water tomato plants?
+                </div>
+                <div class="suggested-question" data-question="What is the best time to plant wheat in northern regions?">
+                    What is the best time to plant wheat in northern regions?
+                </div>
+                <div class="suggested-question" data-question="How can I prevent pests in organic farming?">
+                    How can I prevent pests in organic farming?
+                </div>
+            </div>
+            
+
+            <div class="ai-features">
+                <div class="ai-feature">
+                    <i class="fas fa-seedling"></i>
+                    <h3>Crop Advice</h3>
+                    <p>Get personalized recommendations for planting, harvesting, and crop rotation.</p>
+                </div>
+                <div class="ai-feature">
+                    <i class="fas fa-tractor"></i>
+                    <h3>Farming Techniques</h3>
+                    <p>Learn about modern and traditional farming methods for better yields.</p>
+                </div>
+                <div class="ai-feature">
+                    <i class="fas fa-shopping-cart"></i>
+                    <h3>Marketplace Help</h3>
+                    <p>Get assistance with buying, selling, and using the FreshFarm platform.</p>
+                </div>
+                <div class="ai-feature">
+                    <i class="fas fa-leaf"></i>
+                    <h3>Organic Farming</h3>
+                    <p>Expert advice on sustainable and organic farming practices.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>FreshFarm Marketplace</h3>
+                <p>Connecting local farmers directly with consumers for fresher produce and stronger communities.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="marketplace.html">Marketplace</a></li>
+                    <li><a href="Listing.html">Listing Products</a></li>
+                    <li><a href="ai-chat.html">AI Assistant</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Help & Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Return Policy</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Newsletter</h4>
+                <p>Subscribe to get updates on new products and special offers</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 FreshFarm Local Marketplace. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="AI assistant.js"></script>
+</body>
+</html>

@@ -1,0 +1,391 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - FreshFarm</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(to right, #4caf50, #81c784);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      padding: 20px;
+    }
+    
+    .login-wrapper {
+      display: flex;
+      width: 90%;
+      max-width: 1000px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0px 10px 30px rgba(0,0,0,0.2);
+      overflow: hidden;
+    }
+    
+    .brand-section {
+      flex: 1;
+      background: linear-gradient(to bottom right, #2E8B57, #228B22);
+      color: white;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+    
+    .brand-logo {
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+    }
+    
+    .brand-title {
+      font-size: 2.2rem;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    
+    .brand-subtitle {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      max-width: 350px;
+    }
+    
+    .brand-features {
+      text-align: left;
+      width: 100%;
+      max-width: 300px;
+    }
+    
+    .feature {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    
+    .feature i {
+      margin-right: 10px;
+      color: #FFD700;
+    }
+    
+    .login-container {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+      font-size: 1.8rem;
+    }
+    
+    .welcome-message {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #666;
+      font-size: 1rem;
+    }
+    
+    .role-select {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 25px;
+    }
+    
+    .role-option {
+      flex: 1;
+      text-align: center;
+      padding: 15px;
+      margin: 5px;
+      border: 2px solid #ddd;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+      background: #f9f9f9;
+    }
+    
+    .role-option.active {
+      border-color: #4caf50;
+      background: #e8f5e9;
+      transform: translateY(-3px);
+      box-shadow: 0 5px 15px rgba(76, 175, 80, 0.2);
+    }
+    
+    .role-option i {
+      font-size: 28px;
+      margin-bottom: 8px;
+      display: block;
+      color: #4caf50;
+    }
+    
+    .form-group {
+      margin-bottom: 20px;
+    }
+    
+    input {
+      width: 100%;
+      padding: 14px;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+    
+    input:focus {
+      border-color: #4caf50;
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.2);
+    }
+    
+    .google-btn {
+      width: 100%;
+      padding: 14px;
+      background: #fff;
+      color: #444;
+      border: 1px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 20px;
+    }
+    
+    .google-btn:hover {
+      background: #f5f5f5;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    
+    .google-btn i {
+      margin-right: 10px;
+      color: #DB4437;
+      font-size: 18px;
+    }
+    
+    .divider {
+      display: flex;
+      align-items: center;
+      margin: 20px 0;
+    }
+    
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #ddd;
+    }
+    
+    .divider span {
+      padding: 0 15px;
+      color: #777;
+      font-size: 14px;
+    }
+    
+    button {
+      width: 100%;
+      padding: 14px;
+      background: #4caf50;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+      font-weight: 600;
+    }
+    
+    button:hover {
+      background: #388e3c;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(56, 142, 60, 0.3);
+    }
+    
+    .view-all {
+      text-align: center;
+      margin-top: 20px;
+    }
+    
+    .view-all a {
+      text-decoration: none;
+      color: #4caf50;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+    
+    .view-all a:hover {
+      color: #388e3c;
+      text-decoration: underline;
+    }
+    
+    .forgot-password {
+      text-align: right;
+      margin-top: 10px;
+    }
+    
+    .forgot-password a {
+      color: #4caf50;
+      text-decoration: none;
+      font-size: 14px;
+    }
+    
+    .forgot-password a:hover {
+      text-decoration: underline;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .login-wrapper {
+        flex-direction: column;
+        width: 95%;
+      }
+      
+      .brand-section {
+        padding: 30px 20px;
+      }
+      
+      .brand-title {
+        font-size: 1.8rem;
+      }
+      
+      .login-container {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-wrapper">
+    <!-- Brand Section -->
+    <div class="brand-section">
+      <div class="brand-logo">
+        <i class="fas fa-seedling"></i>
+      </div>
+      <h1 class="brand-title">Welcome Back!</h1>
+      <p class="brand-subtitle">We're glad to see you again. Continue your journey with FreshFarm Pakistan to access fresh, local produce or manage your farm products.</p>
+      
+      <div class="brand-features">
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Access your personalized dashboard</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Track your orders or sales</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Connect with local farmers/buyers</span>
+        </div>
+        <div class="feature">
+          <i class="fas fa-check-circle"></i>
+          <span>Manage your account settings</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Login Form Section -->
+    <div class="login-container">
+      <h2>Login to Your Account</h2>
+      <p class="welcome-message">Sign in to continue to FreshFarm Pakistan</p>
+
+      <!-- Role Select -->
+      <div class="role-select">
+        <div class="role-option active" id="buyer">
+          <i class="fas fa-shopping-cart"></i>
+          Buyer
+        </div>
+        <div class="role-option" id="farmer">
+          <i class="fas fa-tractor"></i>
+          Farmer
+        </div>
+      </div>
+
+      <!-- Google Sign In -->
+      <button class="google-btn">
+        <i class="fab fa-google"></i> Login with Google
+      </button>
+      
+      <div class="divider">
+        <span>OR</span>
+      </div>
+
+      <!-- Login Form -->
+      <form>
+        <div class="form-group">
+          <input type="email" placeholder="Email Address" required>
+        </div>
+        <div class="form-group">
+          <input type="password" placeholder="Password" required>
+        </div>
+        
+        <div class="forgot-password">
+          <a href="#">Forgot your password?</a>
+        </div>
+
+        <button type="submit" id="login-btn">Login as Buyer</button>
+
+        <div class="view-all">
+          <p>Don't have an account? <a href="register.html">Sign Up</a></p>
+          <a href="Home.html">← Back to Home</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script>
+    const buyerBtn = document.getElementById('buyer');
+    const farmerBtn = document.getElementById('farmer');
+    const loginBtn = document.getElementById('login-btn');
+
+    // Role selection functionality
+    buyerBtn.addEventListener('click', () => {
+      buyerBtn.classList.add('active');
+      farmerBtn.classList.remove('active');
+      loginBtn.textContent = "Login as Buyer";
+    });
+
+    farmerBtn.addEventListener('click', () => {
+      farmerBtn.classList.add('active');
+      buyerBtn.classList.remove('active');
+      loginBtn.textContent = "Login as Farmer";
+    });
+
+    // Google sign-in button functionality
+    document.querySelector('.google-btn').addEventListener('click', function(e) {
+      e.preventDefault();
+      alert('Google login would be implemented here. For now, please use the form below.');
+    });
+
+    // Form submission
+    document.querySelector('form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const role = buyerBtn.classList.contains('active') ? 'Buyer' : 'Farmer';
+      alert(`Login successful as ${role}! Redirecting to dashboard...`);
+      // In a real application, you would redirect to the appropriate dashboard
+      // window.location.href = role === 'Farmer' ? 'farmer-dashboard.html' : 'buyer-dashboard.html';
+    });
+  </script>
+
+</body>
+</html>
+

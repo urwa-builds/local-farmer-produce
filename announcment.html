@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Announcements - FreshFarm</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="announcment.css">
+    </head>
+<body>
+    <!-- Header with Navigation -->
+    <header>
+        <div class="container">
+            <nav class="nav-container">
+                <div class="nav-logo">
+                    <i class="fas fa-seedling"></i>
+                    <span>FreshFarm</span>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="Home.html" class="nav-link">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="marketplace.html" class="nav-link">Marketplace</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="Listing.html" class="nav-link">Listing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="buyer.html" class="nav-link">Cart</a>
+                    </li>
+                     <li class="nav-item">
+                        <a href="Al assistant.html" class="nav-link">AI Assistant</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="announcement.html" class="nav-link active">Announcements</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contact.html" class="nav-link">Contact</a>
+                    </li>
+                            <li><a href="register.html" class="btn">Register</a></li>
+                    
+                     </li>
+                    <li><a href="login.html" class="btn">Login</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <h1 class="page-title">Farm Announcements & Tips</h1>
+        
+        <!-- Filters Section -->
+        <section class="filters">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All Updates</button>
+                <button class="filter-btn" data-filter="tips">Farming Tips</button>
+                <button class="filter-btn" data-filter="seasonal">Seasonal News</button>
+                <button class="filter-btn" data-filter="events">Events</button>
+            </div>
+        </section>
+        
+        <!-- Announcements Grid -->
+        <section class="announcements-grid" id="announcements-grid">
+            <!-- Announcements will be dynamically added here -->
+        </section>
+        
+        <!-- Seasonal Products Section -->
+        <section class="seasonal-section">
+            <h2 class="seasonal-title">In Season Now</h2>
+            <div class="seasonal-products">
+                <div class="seasonal-product">
+                    <img src="apple.webp" alt="Apples">
+                    <h4>Fresh Apples</h4>
+                    <p>₹120/kg</p>
+                </div>
+                <div class="seasonal-product">
+                    <img src="banana.webp" alt="Bananas">
+                    <h4>Organic Bananas</h4>
+                    <p>₹60/dozen</p>
+                </div>
+                <div class="seasonal-product">
+                    <img src="graps.jpg" alt="Grapes">
+                    <h4>Sweet Grapes</h4>
+                    <p>₹180/kg</p>
+                </div>
+                <div class="seasonal-product">
+                    <img src="managos.jpg" alt="Mangoes">
+                    <h4>Fresh Mangoes</h4>
+                    <p>₹150/kg</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-section">
+                    <h3>FreshFarm Marketplace</h3>
+                    <p>Connecting local farmers directly with consumers for fresher produce and stronger communities.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="Home.html">Home</a></li>
+                        <li><a href="marketplace.html">Marketplace</a></li>
+                        <li><a href="Listing.html">Listing Products</a></li>
+                        <li><a href="buyer.html">Shopping Cart</a></li>
+                        <li><a href="Al assistant.html">AI Assistant</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Help & Support</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping & Delivery</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get updates on new products and special offers</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required>
+                        <button type="submit">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 FreshFarm Local Marketplace. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for full announcement content -->
+    <div class="modal" id="announcement-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <h2 class="modal-title" id="modal-title"></h2>
+            <span class="modal-date" id="modal-date"></span>
+            <img src="" alt="" class="modal-image" id="modal-image">
+            <div class="modal-full-content" id="modal-full-content"></div>
+        </div>
+    </div>
+    <script src="announcment.js"></script>
+</body>
+</html>
